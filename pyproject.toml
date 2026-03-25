@@ -1,0 +1,15 @@
+[project]
+name = "mars-bifacial-agrivoltaic-sim"
+version = "0.1.0"
+description = "Simulation of bifacial solar panels with agrivoltaic farming on Mars surface (Arabia Terra)"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "pvlib>=0.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ipython", "jupyter"]
